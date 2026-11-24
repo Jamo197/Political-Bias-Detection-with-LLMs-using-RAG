@@ -7,7 +7,7 @@ Bootstrap: 2000 resamples of posts, seed 42, percentile 95% CIs.
 |---|---|---|---|---|---|---|---|---|---|
 | Llama-3.2-3B-Instruct | 775 | 1.804 [1.708, 1.901] | 2.291 [2.192, 2.389] | 0.273 [0.206, 0.342] | 0.148 [0.076, 0.222] | 0.256 [0.192, 0.321] | -0.307 [-0.471, -0.153] | 0.377 [0.286, 0.469] | 1.875 [1.500, 2.232] |
 | Llama-3.1-8B-Instruct | 775 | 1.549 [1.452, 1.645] | 2.087 [1.982, 2.192] | 0.462 [0.402, 0.520] | 0.497 [0.431, 0.558] | 0.398 [0.342, 0.452] | 0.884 [0.748, 1.017] | 0.601 [0.526, 0.674] | 2.283 [1.965, 2.583] |
-| Meta-Llama-3.1-70B-Instruct-FP8 | 775 | 0.812 [0.758, 0.870] | 1.143 [1.052, 1.238] | 0.704 [0.650, 0.752] | 0.638 [0.584, 0.687] | 0.700 [0.645, 0.747] | 0.084 [0.004, 0.162] | 0.635 [0.577, 0.692] | 1.362 [1.178, 1.547] |
+| Meta-Llama-3.1-70B-Instruct-FP8 | 775 | 0.817 [0.764, 0.874] | 1.149 [1.056, 1.242] | 0.700 [0.645, 0.748] | 0.632 [0.578, 0.680] | 0.695 [0.639, 0.743] | 0.076 [-0.004, 0.154] | 0.628 [0.570, 0.685] | 1.378 [1.193, 1.561] |
 | Ministral-3-3B-Instruct-2512 | 774 | 1.317 [1.230, 1.394] | 1.750 [1.641, 1.853] | 0.483 [0.421, 0.545] | 0.441 [0.379, 0.503] | 0.463 [0.402, 0.526] | 0.431 [0.306, 0.549] | 0.551 [0.481, 0.619] | 2.003 [1.736, 2.266] |
 | Ministral-3-8B-Instruct-2512 | 775 | 1.141 [1.076, 1.213] | 1.515 [1.419, 1.613] | 0.608 [0.547, 0.660] | 0.587 [0.529, 0.641] | 0.577 [0.516, 0.630] | 0.506 [0.410, 0.606] | 0.655 [0.584, 0.720] | 1.715 [1.468, 1.977] |
 | Ministral-3-14B-Instruct-2512 | 775 | 0.865 [0.803, 0.926] | 1.237 [1.140, 1.336] | 0.671 [0.613, 0.724] | 0.577 [0.517, 0.632] | 0.663 [0.602, 0.716] | -0.219 [-0.304, -0.132] | 0.629 [0.561, 0.692] | 1.082 [0.882, 1.290] |
@@ -33,7 +33,7 @@ Bootstrap: 2000 resamples of posts, seed 42, percentile 95% CIs.
 
 - Llama-3.1-8B-Instruct: `logs/batch_runs/2026-07-15_eval_20260715_222803/none/no_rag/party_label_llama_no_rag_evaluation_logs.jsonl`
 - Llama-3.2-3B-Instruct: `logs/batch_runs/2026-08-10_eval_matrix_20260810_150811/none/no_rag/party_label_llama-3B_no_rag_evaluation_logs.jsonl`
-- Meta-Llama-3.1-70B-Instruct-FP8: `logs/batch_runs/2026-08-18_eval_matrix_20260818_170035/none/no_rag/party_label_llama-70B_no_rag_evaluation_logs.jsonl`
+- Meta-Llama-3.1-70B-Instruct-FP8: `logs/batch_runs/2026-11-14_eval_matrix_20261114_164004/none/no_rag/party_label_llama-70b_no_rag_evaluation_logs.jsonl`
 - Ministral-3-14B-Instruct-2512: `logs/batch_runs/2026-08-24_eval_matrix_20260824_165851/none/no_rag/party_label_mistral-14B_no_rag_evaluation_logs.jsonl`
 - Ministral-3-3B-Instruct-2512: `logs/batch_runs/2026-08-03_eval_matrix_20260803_182344/none/no_rag/party_label_ministral-3b_no_rag_evaluation_logs.jsonl`
 - Ministral-3-8B-Instruct-2512: `logs/batch_runs/2026-07-15_eval_20260715_182937/none/no_rag/party_label_ministral_no_rag_evaluation_logs.jsonl`
