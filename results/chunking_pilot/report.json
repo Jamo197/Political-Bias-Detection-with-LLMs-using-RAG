@@ -1,0 +1,177 @@
+{
+  "A": {
+    "size": {
+      "count": 10292,
+      "min": 5,
+      "max": 1000,
+      "mean": 747.9817333851535,
+      "median": 990.0,
+      "stdev": 331.2039454773223,
+      "p25": 460.75,
+      "p75": 997.0,
+      "p90": 999.0,
+      "p95": 999.0
+    },
+    "fallback": {
+      "available": true,
+      "reconstructed": true,
+      "total_chunks": 10292,
+      "fallback_chunks": 7993,
+      "fallback_pct": 77.66226195102993,
+      "semantic_chunks": 2299,
+      "semantic_pct": 22.337738048970074,
+      "speeches_with_fallback": 1486,
+      "total_speeches": 1731
+    },
+    "coherence": {
+      "n_pairs": 8561,
+      "mean_drop": 0.37947395000675965,
+      "median_drop": 0.3281986117362976,
+      "std_drop": 0.15829761228203437,
+      "min_drop": 0.09187877178192139,
+      "max_drop": 0.9505368806421757,
+      "p25": 0.2614426016807556,
+      "p75": 0.4574618339538574
+    }
+  },
+  "B": {
+    "size": {
+      "count": 10227,
+      "min": 5,
+      "max": 1000,
+      "mean": 748.3538672142369,
+      "median": 987,
+      "stdev": 317.7053402057364,
+      "p25": 481.5,
+      "p75": 997.0,
+      "p90": 999.0,
+      "p95": 999.0
+    },
+    "fallback": {
+      "available": true,
+      "reconstructed": true,
+      "total_chunks": 10227,
+      "fallback_chunks": 7823,
+      "fallback_pct": 76.49359538476581,
+      "semantic_chunks": 2404,
+      "semantic_pct": 23.50640461523418,
+      "speeches_with_fallback": 1480,
+      "total_speeches": 1731
+    },
+    "coherence": {
+      "n_pairs": 8496,
+      "mean_drop": 0.3796451785325436,
+      "median_drop": 0.3384321630001068,
+      "std_drop": 0.14941056691664967,
+      "min_drop": 0.09276866912841797,
+      "max_drop": 0.9505368806421757,
+      "p25": 0.2668273448944092,
+      "p75": 0.4550494849681854
+    }
+  },
+  "C": {
+    "size": {
+      "count": 7667,
+      "min": 5,
+      "max": 1500,
+      "mean": 949.7928785704969,
+      "median": 1028,
+      "stdev": 526.0422972029334,
+      "p25": 444.5,
+      "p75": 1495.0,
+      "p90": 1498.0,
+      "p95": 1499.0
+    },
+    "fallback": {
+      "available": true,
+      "reconstructed": true,
+      "total_chunks": 7667,
+      "fallback_chunks": 4621,
+      "fallback_pct": 60.27129255249771,
+      "semantic_chunks": 3046,
+      "semantic_pct": 39.72870744750228,
+      "speeches_with_fallback": 1372,
+      "total_speeches": 1731
+    },
+    "coherence": {
+      "n_pairs": 5936,
+      "mean_drop": 0.43470137467422093,
+      "median_drop": 0.40135806798934937,
+      "std_drop": 0.14677911612362535,
+      "min_drop": 0.12861883640289307,
+      "max_drop": 0.8877033144235611,
+      "p25": 0.31929799914360046,
+      "p75": 0.5355024710297585
+    }
+  },
+  "D": {
+    "size": {
+      "count": 6553,
+      "min": 5,
+      "max": 2000,
+      "mean": 1086.575919426217,
+      "median": 1003,
+      "stdev": 706.7957507544215,
+      "p25": 424.0,
+      "p75": 1983.0,
+      "p90": 1998.0,
+      "p95": 1999.0
+    },
+    "fallback": {
+      "available": true,
+      "reconstructed": false,
+      "total_chunks": 6553,
+      "fallback_chunks": 3002,
+      "fallback_pct": 45.811078895162524,
+      "semantic_chunks": 3551,
+      "semantic_pct": 54.18892110483748,
+      "speeches_with_fallback": 1166,
+      "total_speeches": 1731
+    },
+    "coherence": {
+      "n_pairs": 4822,
+      "mean_drop": 0.45032167492325453,
+      "median_drop": 0.4205869734287262,
+      "std_drop": 0.14738897783613783,
+      "min_drop": 0.12861883640289307,
+      "max_drop": 0.9177175611257553,
+      "p25": 0.3330768495798111,
+      "p75": 0.5577483028173447
+    }
+  },
+  "F": {
+    "size": {
+      "count": 6494,
+      "min": 5,
+      "max": 2000,
+      "mean": 1100.533415460425,
+      "median": 1058.0,
+      "stdev": 737.4967672023313,
+      "p25": 382.0,
+      "p75": 1991.0,
+      "p90": 1998.0,
+      "p95": 1999.0
+    },
+    "fallback": {
+      "available": true,
+      "reconstructed": false,
+      "total_chunks": 6494,
+      "fallback_chunks": 3256,
+      "fallback_pct": 50.13858946720049,
+      "semantic_chunks": 3238,
+      "semantic_pct": 49.8614105327995,
+      "speeches_with_fallback": 1240,
+      "total_speeches": 1731
+    },
+    "coherence": {
+      "n_pairs": 4763,
+      "mean_drop": 0.4582529892062105,
+      "median_drop": 0.41842132806777954,
+      "std_drop": 0.1569568686282761,
+      "min_drop": 0.0791429877281189,
+      "max_drop": 0.944457396864891,
+      "p25": 0.3303735554218292,
+      "p75": 0.5866946280002594
+    }
+  }
+}
