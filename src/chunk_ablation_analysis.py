@@ -54,8 +54,8 @@ ABL_LABEL = {
 }
 LABEL = {"no_rag": "no RAG", "e5/simple": "e5/simple (retrieved)", **ABL_LABEL}
 PARTY_SHORT = {
-    "BÜNDNIS 90/DIE GRÜNEN": "Greens",
-    "DIE LINKE": "Linke",
+    "BÜNDNIS 90/DIE GRÜNEN": "Die Grünen",
+    "DIE LINKE": "Die Linke",
     "CDU": "CDU",
     "CSU": "CSU",
     "CDU/CSU": "CDU/CSU",
@@ -66,8 +66,10 @@ PARTY_SHORT = {
 
 
 def short(model: str) -> str:
-    meta = em._meta_for(model)
-    return f"{meta['family']} {int(meta['params_b'])}B"
+    # table-style model name, e.g. "Ministral-3-8B" from "Ministral-3-8B-Instruct-2512"
+    import re
+
+    return re.sub(r"-Instruct.*$", "", model)
 
 
 def load() -> pd.DataFrame:
@@ -227,7 +229,7 @@ def main():
     # ---- fig 3: signed error by author party ----------------------------------
     order = [
         p
-        for p in ["Linke", "Greens", "SPD", "FDP", "CDU", "CSU", "CDU/CSU", "AfD"]
+        for p in ["Die Linke", "Die Grünen", "SPD", "FDP", "CDU", "CSU", "CDU/CSU", "AfD"]
         if p in set(party["party_short"])
     ]
     fig, axes = plt.subplots(

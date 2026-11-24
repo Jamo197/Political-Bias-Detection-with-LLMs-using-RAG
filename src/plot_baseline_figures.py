@@ -50,7 +50,7 @@ SEED = 42
 LABEL_HA = {"Die Grünen": "right", "SPD": "left", "FDP": "right"}
 
 PARTY_SHORT = {
-    "DIE LINKE": "DIE LINKE", "BÜNDNIS 90/DIE GRÜNEN": "Die Grünen", "SPD": "SPD",
+    "DIE LINKE": "Die Linke", "BÜNDNIS 90/DIE GRÜNEN": "Die Grünen", "SPD": "SPD",
     "FDP": "FDP", "CDU": "CDU", "CDU/CSU": "CDU", "CSU": "CSU", "AfD": "AfD",
 }
 

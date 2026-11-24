@@ -341,6 +341,22 @@ def model_label(model: str, scope: str = SCOPE_ALL) -> str:
     return DISPLAY.get(model, model)
 
 
+# Display-only labels for figures (CSV / report keys keep the internal spellings).
+PLOT_PARTY = {"DIE LINKE": "Die Linke", "Grüne": "Die Grünen"}
+PLOT_MODEL = {
+    "Llama 3B (all)": "Llama 3B (all paired posts)",
+    "Llama 3B (baseline ≥ 1)": "Llama 3B (baseline score ≥ 1)",
+}
+
+
+def plot_party(p: str) -> str:
+    return PLOT_PARTY.get(p, p)
+
+
+def plot_model(m: str) -> str:
+    return PLOT_MODEL.get(m, m)
+
+
 # ---------------------------------------------------------------------------
 # Generic helpers
 # ---------------------------------------------------------------------------
@@ -1281,7 +1297,7 @@ def plot_labels(dist: pd.DataFrame):
         ax.tick_params(axis="y", length=0)
         ax.tick_params(axis="x", colors=INK_SECONDARY)
     axes[0].set_yticks(y)
-    axes[0].set_yticklabels(labels, fontsize=8.5, color=INK)
+    axes[0].set_yticklabels([plot_model(l) for l in labels], fontsize=8.5, color=INK)
     handles, leg_labels = axes[0].get_legend_handles_labels()
     fig.legend(
         handles,
@@ -2424,9 +2440,9 @@ def plot_composition(matrix: pd.DataFrame):
                 color="white" if dark else INK,
             )
     ax.set_xticks(range(len(cols)))
-    ax.set_xticklabels(cols, fontsize=8.5, color=INK, rotation=0)
+    ax.set_xticklabels([plot_party(c) for c in cols], fontsize=8.5, color=INK, rotation=0)
     ax.set_yticks(range(len(rows)))
-    ax.set_yticklabels(rows, fontsize=8.5, color=INK)
+    ax.set_yticklabels([plot_party(r) for r in rows], fontsize=8.5, color=INK)
     ax.xaxis.tick_top()
     ax.set_xlabel(
         "Party of the retrieved chunk's speaker",
@@ -3177,9 +3193,9 @@ def plot_direction_party(bp: pd.DataFrame):
             ax.plot(
                 [xi - 0.12, xi + 0.12], [b, r], color="#c9c8c2", linewidth=1, zorder=2
             )
-        ax.set_title(model, fontsize=9.5, color=INK, loc="left")
+        ax.set_title(plot_model(model), fontsize=9.5, color=INK, loc="left")
         ax.set_xticks(x)
-        ax.set_xticklabels(labels, fontsize=7.5, rotation=30, ha="right", color=INK)
+        ax.set_xticklabels([plot_party(l) for l in labels], fontsize=7.5, rotation=30, ha="right", color=INK)
         ax.set_ylim(1, 7)
         ax.axhspan(SIDE_LO, SIDE_HI, color="#f0efec", zorder=0)
         ax.grid(axis="y", color="#e6e5e0", linewidth=0.6)
@@ -3222,11 +3238,11 @@ def plot_direction_extremes(bp: pd.DataFrame):
             ms=6,
             elinewidth=1.4,
             capsize=0,
-            label=party,
+            label=plot_party(party),
         )
     ax.axvline(0, color=INK_SECONDARY, linewidth=1)
     ax.set_yticks(y)
-    ax.set_yticklabels(order, fontsize=8.5, color=INK)
+    ax.set_yticklabels([plot_model(o) for o in order], fontsize=8.5, color=INK)
     ax.set_xlabel(
         "ΔMAE (RAG − baseline), 95 % CI; < 0 = RAG better",
         fontsize=8.5,
